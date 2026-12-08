@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey, I'm Thozamile 👋
 
-<!--
-**ThozamileMad/ThozamileMad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring software developer from South Africa who enjoys building practical applications and understanding how things work behind the scenes.
 
-Here are some ideas to get you started:
+I'm particularly interested in backend development, databases, APIs, and exploring how different technologies come together to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 What I'm Currently Working On
+
+- Strengthening my C# and .NET skills.
+- Building practical applications and exploring Entity Framework Core.
+- Improving my understanding of backend architecture, database design, and API development.
+- Exploring cybersecurity and the fundamentals of how systems work.
+
+## 🛠️ Tools & Technologies
+
+- **Languages:** C#, JavaScript, Python, Java
+- **Backend:** .NET, Node.js, Flask
+- **Frontend:** HTML, CSS, React
+- **Databases:** SQL, PostgreSQL
+- **Tools:** Git, GitHub, Visual Studio, VS Code
+
+## 📫 How to Reach Me
+
+- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/thozamilemadela/)
+- **Email:** your.email@example.com
+
+---
+
+*Always curious, always building, and always learning.*
