@@ -21,7 +21,7 @@ I'm particularly interested in backend development, databases, APIs, and explori
 
 ## 📫 How to Reach Me
 
-- **LinkedIn:** [Thozamile Madela](https://www.linkedin.com/in/thozamilemadela/)
+- **LinkedIn:** [https://www.linkedin.com/in/thozamilemadela/](https://www.linkedin.com/in/thozamilemadela/)
 - **Email:** thozamilemadela164@gmail.com
 
 ---
