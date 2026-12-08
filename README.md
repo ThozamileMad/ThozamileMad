@@ -22,7 +22,7 @@ I'm particularly interested in backend development, databases, APIs, and explori
 ## 📫 How to Reach Me
 
 - **LinkedIn:** [Thozamile Madela](https://www.linkedin.com/in/thozamilemadela/)
-- **Email:** your.email@example.com
+- **Email:** thozamilemadela164@gmail.com
 
 ---
 
