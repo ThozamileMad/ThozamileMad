@@ -21,7 +21,7 @@ I'm particularly interested in backend development, databases, APIs, and explori
 
 ## 📫 How to Reach Me
 
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/thozamilemadela/)
+- **LinkedIn:** [Thozamile Madela](https://www.linkedin.com/in/thozamilemadela/)
 - **Email:** your.email@example.com
 
 ---
